@@ -96,6 +96,7 @@ html { scroll-padding-top: 120px; }
 dialog[open] { animation: open-dialog .22s ease-out; }
 .motion-paused *, .motion-paused *::before, .motion-paused *::after { animation-play-state: paused !important; }
 .motion-paused .reveal-ready { opacity: 1; translate: none; transition: none; }
+.motion-paused .hero-copy, .motion-paused .circuit, .motion-paused dialog[open] { animation: none !important; }
 
 html[data-theme="dark"] .hero-eyebrow,
 html[data-theme="dark"] .hero-note,
